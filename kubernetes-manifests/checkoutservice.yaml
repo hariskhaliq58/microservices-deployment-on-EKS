@@ -42,7 +42,7 @@ spec:
                 - ALL
             privileged: false
             readOnlyRootFilesystem: true
-          image: checkoutservice
+          image: mharis3008/k8s-kubeadm-vagrant:checkoutservice-latest
           ports:
           - containerPort: 5050
           readinessProbe:

@@ -43,7 +43,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: adservice
+        image: mharis3008/k8s-kubeadm-vagrant:adservice-latest
         ports:
         - containerPort: 9555
         env:

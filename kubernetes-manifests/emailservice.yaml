@@ -43,7 +43,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: emailservice
+        image: mharis3008/k8s-kubeadm-vagrant:emailservice-latest
         ports:
         - containerPort: 8080
         env:

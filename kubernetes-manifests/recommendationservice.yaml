@@ -43,7 +43,7 @@ spec:
               - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: recommendationservice
+        image: mharis3008/k8s-kubeadm-vagrant:recommendationservice-latest
         ports:
         - containerPort: 8080
         readinessProbe:
